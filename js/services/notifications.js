@@ -29,7 +29,7 @@ export const NotificationsService = {
     if (hasPermission) {
       new Notification(title, {
         body: body,
-        icon: '/assets/icons/icon.png'
+        icon: './assets/icons/icon.png'
       });
     }
   }

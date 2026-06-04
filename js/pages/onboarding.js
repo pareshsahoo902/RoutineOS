@@ -54,7 +54,7 @@ export default class OnboardingView {
     return `
       <div class="onboarding-container justify-center">
         <div class="flex-col items-center gap-6">
-          <img src="/assets/images/splashscreen.png" alt="RoutineOS Splash" class="hero-image">
+          <img src="./assets/images/splashscreen.png" alt="RoutineOS Splash" class="hero-image">
           <h1 class="text-3xl text-center mt-8">RoutineOS</h1>
           <p class="text-lg text-secondary text-center mt-4">Build consistency one day at a time.</p>
         </div>
