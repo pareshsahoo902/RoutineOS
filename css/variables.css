@@ -1,0 +1,117 @@
+/* CSS Variables (Tailwind Compatible Naming for Design Tokens) */
+:root {
+  /* Colors - Derived from Logo & Brand Persona */
+  /* Primary: Lavender Purple */
+  --color-primary-50: #F3EEFB;
+  --color-primary-100: #E6DCF6;
+  --color-primary-300: #B79CE8;
+  --color-primary-500: #885CD9; /* Main Primary */
+  --color-primary-700: #5C3E93;
+  --color-primary-900: #2E1F49;
+
+  /* Secondary: Soft Pink */
+  --color-secondary-50: #FEF5F7;
+  --color-secondary-100: #FDECEF;
+  --color-secondary-300: #F8BCCC;
+  --color-secondary-500: #F38CA8; /* Main Secondary */
+  --color-secondary-700: #A86174;
+
+  /* Accent: Peach */
+  --color-accent-100: #FEF2EC;
+  --color-accent-300: #FCD2BD;
+  --color-accent-500: #FAB38F;
+
+  /* Success/Mint Green */
+  --color-success-100: #ECFDF5;
+  --color-success-500: #10B981;
+  --color-success-700: #047857;
+
+  /* Danger/Red for destructive actions */
+  --color-danger-500: #EF4444;
+
+  /* Neutrals / Backgrounds (Warm Off-White to Dark Purple) */
+  --color-surface-bg: #FAF9F6; /* Warm off-white */
+  --color-surface-card: #FFFFFF;
+  --color-surface-card-hover: #F8F8F8;
+
+  --color-text-primary: #2D2438; /* Dark, warm purple/gray */
+  --color-text-secondary: #6B6276;
+  --color-text-muted: #A19BA8;
+
+  --color-border: #EAE6EF;
+  --color-border-hover: #D5CEDD;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-heading: 'Nunito', 'Inter', sans-serif; /* Soft, rounded headings */
+
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing (4px scale) */
+  --spacing-1: 0.25rem;   /* 4px */
+  --spacing-2: 0.5rem;    /* 8px */
+  --spacing-3: 0.75rem;   /* 12px */
+  --spacing-4: 1rem;      /* 16px */
+  --spacing-5: 1.25rem;   /* 20px */
+  --spacing-6: 1.5rem;    /* 24px */
+  --spacing-8: 2rem;      /* 32px */
+  --spacing-10: 2.5rem;   /* 40px */
+  --spacing-12: 3rem;     /* 48px */
+  --spacing-16: 4rem;     /* 64px */
+  --spacing-20: 5rem;     /* 80px */
+  --spacing-safe-bottom: env(safe-area-inset-bottom, 20px);
+
+  /* Border Radius */
+  --radius-sm: 0.375rem;  /* 6px */
+  --radius-md: 0.5rem;    /* 8px */
+  --radius-lg: 1rem;      /* 16px */
+  --radius-xl: 1.5rem;    /* 24px */
+  --radius-2xl: 2rem;     /* 32px */
+  --radius-full: 9999px;
+
+  /* Shadows (Soft and Organic) */
+  --shadow-sm: 0 1px 2px 0 rgba(136, 92, 217, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(136, 92, 217, 0.1), 0 2px 4px -1px rgba(136, 92, 217, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(136, 92, 217, 0.1), 0 4px 6px -2px rgba(136, 92, 217, 0.05);
+
+  /* Z-Index */
+  --z-base: 1;
+  --z-nav: 40;
+  --z-fab: 45;
+  --z-modal: 50;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Dark Mode Overrides (Stored in root for dynamic toggling via class) */
+.dark-theme {
+  --color-surface-bg: #1A1625; /* Very dark purple, cozy */
+  --color-surface-card: #272134;
+  --color-surface-card-hover: #312A42;
+
+  --color-text-primary: #F3EEFB;
+  --color-text-secondary: #BFAECB;
+  --color-text-muted: #847596;
+
+  --color-border: #3A324A;
+  --color-border-hover: #4D445F;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+}

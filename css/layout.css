@@ -1,0 +1,133 @@
+/* Layout and Structural CSS */
+#app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  max-width: 600px; /* Constrain on desktop, center it */
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  background-color: var(--color-surface-bg);
+}
+
+/* On pure mobile devices, make it fill the screen */
+@media (max-width: 600px) {
+  #app-container {
+    box-shadow: none;
+    max-width: 100%;
+  }
+}
+
+#router-view {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: var(--spacing-6) var(--spacing-4);
+  padding-bottom: calc(var(--spacing-20) + var(--spacing-safe-bottom)); /* Leave space for bottom nav */
+  scrollbar-width: none; /* Firefox */
+}
+
+#router-view::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+/* Bottom Navigation */
+#bottom-nav {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: var(--color-surface-card);
+  border-top: 1px solid var(--color-border);
+  padding-bottom: var(--spacing-safe-bottom);
+  height: calc(4rem + var(--spacing-safe-bottom));
+  z-index: var(--z-nav);
+  transition: transform var(--transition-normal);
+}
+
+#bottom-nav.hidden {
+  transform: translateY(100%);
+  pointer-events: none;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  height: 100%;
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.nav-item i {
+  font-size: 24px;
+  margin-bottom: 2px;
+  transition: transform var(--transition-spring);
+}
+
+.nav-item span {
+  font-size: 10px;
+  font-weight: var(--font-weight-medium);
+}
+
+.nav-item.active {
+  color: var(--color-primary-500);
+}
+
+.nav-item.active i {
+  fill: currentColor;
+  transform: scale(1.1);
+}
+
+/* Global Floating Action Button */
+.fab {
+  position: absolute;
+  bottom: calc(5rem + var(--spacing-safe-bottom));
+  right: var(--spacing-4);
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary-500);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  box-shadow: var(--shadow-lg);
+  z-index: var(--z-fab);
+  transition: transform var(--transition-spring), background-color var(--transition-fast), opacity var(--transition-normal);
+}
+
+.fab:active {
+  transform: scale(0.9);
+  background-color: var(--color-primary-700);
+}
+
+.fab.hidden {
+  transform: scale(0);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Utility layout classes */
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: var(--spacing-2); }
+.gap-3 { gap: var(--spacing-3); }
+.gap-4 { gap: var(--spacing-4); }
+.gap-6 { gap: var(--spacing-6); }
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+.mt-4 { margin-top: var(--spacing-4); }
+.mb-4 { margin-bottom: var(--spacing-4); }
+.mt-8 { margin-top: var(--spacing-8); }
