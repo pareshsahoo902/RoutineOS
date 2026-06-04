@@ -1,0 +1,21 @@
+# RoutineOS — Netlify deploy config (Vite SPA)
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# SPA fallback so deep links resolve to the app shell
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Never cache the service worker registration or the HTML shell
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

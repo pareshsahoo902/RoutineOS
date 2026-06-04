@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(mkdir -p extracted)",
+      "Bash(tar -tzf webfetch-1780584127749-ebigko.bin)",
+      "Bash(tar -xzf webfetch-1780584127749-ebigko.bin -C extracted)",
+      "Bash(mkdir -p src/lib src/components public/assets/icons public/assets/images)",
+      "Bash(cp \"C:\\\\Users\\\\pares\\\\.claude\\\\projects\\\\D--Project-RoutineOS\\\\cde38fc9-df31-449a-a675-de00d5bb8f06\\\\tool-results\\\\extracted\\\\routineos\\\\project\\\\assets\\\\icons\\\\icon.png\" public/assets/icons/icon.png)",
+      "Bash(cp \"C:\\\\Users\\\\pares\\\\.claude\\\\projects\\\\D--Project-RoutineOS\\\\cde38fc9-df31-449a-a675-de00d5bb8f06\\\\tool-results\\\\extracted\\\\routineos\\\\project\\\\assets\\\\images\\\\splashscreen.png\" public/assets/images/splashscreen.png)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
